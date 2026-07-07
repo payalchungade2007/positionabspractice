@@ -1,0 +1,99 @@
+*
+{
+     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body
+{
+width: 100%;
+height: 100%;
+
+}
+
+#nav a
+{
+text-decoration: none;
+color: black;
+padding-left: 30px;
+}
+#nav
+{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+#main > h1{
+    font-size: 400px;
+    font-weight: 100;
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+#bottomleft
+{
+    position: absolute;
+    left: 3%;
+    width: 245px;
+    bottom: 8%;
+    top: 65%;
+}
+#bottomleft h1
+{
+    font-size: 20px;
+    padding-bottom: 5px;
+}
+
+#bottomleft p
+{
+    font-size: 15px;
+    padding-bottom: 25px;
+}
+#bottom
+{
+   
+display: flex;
+justify-content:space-between;
+width: 570%;
+padding-bottom: 30px;
+} 
+
+
+#bottom a
+{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+#img
+{
+    position: absolute;
+}
+#imgdemo img
+{
+    position: absolute;
+}
+
+#imgdemo #second
+{
+width: 200px;
+height: 250px;
+right: 40%;
+bottom: 2%;
+}
+#imgdemo #first
+{
+    width: 200px;
+    height: 300px;
+    bottom:20%;
+    right: 28%;
+}
+
+#imgdemo #Third
+{
+
+ width: 150px;
+    height: 200px; 
+    bottom: 18%;
+    right: 51%;  
+}
